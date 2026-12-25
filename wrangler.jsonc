@@ -1,0 +1,21 @@
+{
+  "name": "just-one",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-24",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash",
+    "run_worker_first": [
+      "/linux",
+      "/linux/",
+      "/mac",
+      "/mac/",
+      "/windows",
+      "/windows/",
+      "/setup.sh",
+      "/mac-setup.sh",
+      "/setup.ps1"
+    ]
+  }
+}
